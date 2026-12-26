@@ -22,4 +22,4 @@ Cuando hay una versión nueva, el panel lo avisa arriba y se instala con un bot�
 ## Quitar
 Cierra Resolve y borra `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Workflow Integration Plugins\SubtitulosDinamicos`. Tus subtítulos están en `Documentos\KinetiSubs`.
 
-Hecho por Marketea.
+Hecho por Marketea, con la colaboración de Claude.
