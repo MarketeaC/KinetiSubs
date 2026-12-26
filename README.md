@@ -11,6 +11,21 @@ Subtítulos dinámicos para DaVinci Resolve Studio: el panel escucha tu video, r
 
 Si el panel dice que no puede conectar, en Preferencias › Sistema › General deja los scripts externos en «Local» (External scripting using: Local) y reinicia Resolve.
 
+### Sin el instalador
+Si prefieres no ejecutar el `.exe`, puedes copiar los archivos a mano:
+
+1. Descarga `KinetiSubs-….zip` de la [última versión](../../releases/latest).
+2. Pega esta ruta en la barra de direcciones del Explorador de archivos y pulsa Intro:
+
+   `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Workflow Integration Plugins`
+
+   Si la última carpeta no existe, créala con ese mismo nombre dentro de `Support`.
+3. Crea ahí una carpeta llamada `SubtitulosDinamicos`.
+4. Abre el `.zip`, copia todo lo que hay dentro y pégalo en esa carpeta. El archivo `manifest.xml` tiene que quedar directamente en `SubtitulosDinamicos`, no en una subcarpeta.
+5. Cierra DaVinci Resolve y vuelve a abrirlo.
+
+Las actualizaciones funcionan igual, con el botón del panel.
+
 ## Usar
 1. Con la línea de tiempo de tu video abierta, pulsa **Crear subtítulos**.
 2. Corrige el texto y cambia lo que quieras resaltar.
