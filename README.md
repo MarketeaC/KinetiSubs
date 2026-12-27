@@ -5,11 +5,16 @@ Subtítulos dinámicos para DaVinci Resolve Studio: el panel escucha tu video, r
 **Necesitas:** Windows 10 u 11 y DaVinci Resolve **Studio** 21.2.1 o posterior.
 
 ## Instalar
-1. Descarga `Instalar-KinetiSubs-….msi` de la [última versión](../../releases/latest) y ábrelo. Windows puede avisar de que el editor es desconocido: «Más información» › «Ejecutar de todas formas».
+1. Descarga `Instalar-KinetiSubs-….msi` de la [última versión](../../releases/latest) y ábrelo. Si sale «Windows protegió su PC», pulsa «Más información» › «Ejecutar de todas formas» ([¿por qué sale?](#el-aviso-de-windows)).
 2. Cierra DaVinci Resolve y vuelve a abrirlo.
 3. Abre tu proyecto y ve a **Área de trabajo › Integraciones de dinámicas de trabajo › KinetiSubs** (Workspace › Workflow Integrations).
 
 Si el panel dice que no puede conectar, en Preferencias › Sistema › General deja los scripts externos en «Local» (External scripting using: Local) y reinicia Resolve.
+
+### El aviso de Windows
+«Windows protegió su PC» sale porque el instalador todavía no lleva firma digital y Windows no conoce al editor. No significa que haya encontrado un virus.
+
+El instalador de la versión 1.13.2 se analizó en VirusTotal el 26 de diciembre de 2026 y ninguno de los 63 antivirus lo marcó: [ver el análisis](https://www.virustotal.com/gui/file/c698de8341435372187b39b00bf4704dd543357c107a828cb08f603dab9fe246). Descárgalo siempre desde esta página.
 
 ### Sin el instalador
 Si prefieres no usar el instalador, puedes copiar los archivos a mano:
