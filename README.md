@@ -5,14 +5,14 @@ Subtítulos dinámicos para DaVinci Resolve Studio: el panel escucha tu video, r
 **Necesitas:** Windows 10 u 11 y DaVinci Resolve **Studio** 21.2.1 o posterior.
 
 ## Instalar
-1. Descarga `Instalar-KinetiSubs-….exe` de la [última versión](../../releases/latest) y ábrelo. Windows puede avisar de que el editor es desconocido: «Más información» › «Ejecutar de todas formas».
+1. Descarga `Instalar-KinetiSubs-….msi` de la [última versión](../../releases/latest) y ábrelo. Windows puede avisar de que el editor es desconocido: «Más información» › «Ejecutar de todas formas».
 2. Cierra DaVinci Resolve y vuelve a abrirlo.
 3. Abre tu proyecto y ve a **Área de trabajo › Integraciones de dinámicas de trabajo › KinetiSubs** (Workspace › Workflow Integrations).
 
 Si el panel dice que no puede conectar, en Preferencias › Sistema › General deja los scripts externos en «Local» (External scripting using: Local) y reinicia Resolve.
 
 ### Sin el instalador
-Si prefieres no ejecutar el `.exe`, puedes copiar los archivos a mano:
+Si prefieres no usar el instalador, puedes copiar los archivos a mano:
 
 1. Descarga `KinetiSubs-….zip` de la [última versión](../../releases/latest).
 2. Pega esta ruta en la barra de direcciones del Explorador de archivos y pulsa Intro:
@@ -35,6 +35,6 @@ Las actualizaciones funcionan igual, con el botón del panel.
 Cuando hay una versión nueva, el panel lo avisa arriba y se instala con un botón.
 
 ## Quitar
-Cierra Resolve y borra `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Workflow Integration Plugins\SubtitulosDinamicos`. Tus subtítulos están en `Documentos\KinetiSubs`.
+Cierra Resolve y ve a **Configuración de Windows › Aplicaciones › KinetiSubs › Desinstalar**. Si no aparece ahí (versiones 1.13.1 y anteriores, o copia a mano), borra `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Workflow Integration Plugins\SubtitulosDinamicos`. Tus subtítulos están en `Documentos\KinetiSubs`.
 
 Hecho por Marketea, con la colaboración de Claude.
