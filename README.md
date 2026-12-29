@@ -9,7 +9,7 @@ Subtítulos dinámicos para DaVinci Resolve Studio: el panel escucha tu video, r
 2. Cierra DaVinci Resolve y vuelve a abrirlo.
 3. Abre tu proyecto y ve a **Área de trabajo › Integraciones de dinámicas de trabajo › KinetiSubs** (Workspace › Workflow Integrations).
 
-Si el panel dice que no puede conectar, en Preferencias › Sistema › General deja los scripts externos en «Local» (External scripting using: Local) y reinicia Resolve.
+Si el panel dice que Resolve no responde, espera a que termine de cargar. Si sigue igual, en Preferencias › Sistema › General pon «Programación externa mediante» (External scripting using) en «Local», guarda y reinicia Resolve.
 
 ### El aviso de Windows
 «Windows protegió su PC» sale porque el instalador todavía no lleva firma digital y Windows no conoce al editor. No significa que haya encontrado un virus.
