@@ -39,6 +39,9 @@ Las actualizaciones funcionan igual, con el botón del panel.
 ## Actualizar
 Cuando hay una versión nueva, el panel lo avisa arriba y se instala con un botón.
 
+## Reparar
+Si el panel dice que falta un archivo o deja de funcionar, cierra Resolve y vuelve a abrir el instalador de la misma versión: pulsa **Reparar archivos**. Tus subtítulos se conservan.
+
 ## Quitar
 Cierra Resolve y ve a **Configuración de Windows › Aplicaciones › KinetiSubs › Desinstalar**. Si no aparece ahí (versiones 1.13.1 y anteriores, o copia a mano), borra `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Workflow Integration Plugins\SubtitulosDinamicos`. Tus subtítulos están en `Documentos\KinetiSubs`.
 
